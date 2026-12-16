@@ -1,5 +1,3 @@
-kagglehub
-pyyaml
 pandas
-scikit-learn
 numpy
+ipykernel
